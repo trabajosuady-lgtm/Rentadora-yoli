@@ -1,0 +1,8 @@
+{
+  "name": "Rentadora Yoli",
+  "description": "Diseño y renta de mobiliario infantil premium y decoración boutique para eventos de ensueño en Mérida, Yucatán.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
